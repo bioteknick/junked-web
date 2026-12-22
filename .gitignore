@@ -1,0 +1,11 @@
+node_modules/
+dist/vendor/
+dist/config.js
+dist/import-worker.js
+.env*
+*.log
+.openai/
+.sites/
+supabase/.temp/
+supabase/.branches/
+imports/

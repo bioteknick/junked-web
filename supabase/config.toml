@@ -1,0 +1,8 @@
+project_id = "junked-ai"
+[db.migrations]
+enabled = true
+[db.seed]
+enabled = false
+# Production Auth settings stay dashboard-owned. No [remotes] configuration.
+# Google and Microsoft require registered OAuth clients; custom OpenAI login
+# additionally requires provider approval. Never put OAuth secrets in this file.
